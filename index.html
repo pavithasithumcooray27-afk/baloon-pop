@@ -704,7 +704,7 @@ let best = Number(localStorage.getItem("pavithaBest") || 0);
 bestDisplay.textContent = best;
 
 function resetGame() {
-  player = { x: W / 2, y: H - 60, speed: 350, invulnerable: 0 };
+  player = { x: W / 2, y: H - 82, speed: 350, invulnerable: 0 };
   bullets = [];
   enemies = [];
   enemyBullets = [];
@@ -1067,7 +1067,7 @@ function render() {
     ctx.closePath();
     ctx.fill();
     ctx.restore();
-    drawAircraft(player.x, player.y, "#53e9ff", 1.03);
+    drawAircraft(player.x, player.y, "#53e9ff", 1.18);
   }
 
   for (const particle of particles) {
@@ -1100,6 +1100,13 @@ function render() {
     ctx.font = "15px Arial";
     ctx.fillStyle = "#c4c9e2";
     ctx.fillText(lives <= 0 ? `Final score: ${score}  ·  Press Play Again` : "Press Start Game to defend the skies", W / 2, H / 2 + 25);
+    ctx.shadowBlur = 0;
+    if (lives > 0) {
+      drawAircraft(player.x, player.y, "#53e9ff", 1.18);
+      ctx.font = "bold 11px Arial";
+      ctx.fillStyle = "#bdf8ff";
+      ctx.fillText("YOUR PLANE", player.x, player.y + 43);
+    }
   }
 }
 
