@@ -1,14 +1,1021 @@
-<html>
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    Pavitha
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pavitha Sithum - Commerce student, ACCA learner and aspiring entrepreneur.">
+<title>Pavitha Sithum | Personal Portfolio</title>
+
+<style>
+:root {
+  --bg: #090e1c;
+  --card: #121c32;
+  --text: #f4f6fb;
+  --muted: #aab5ca;
+  --purple: #8b7cff;
+  --cyan: #59d6e8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  background: #090e1cee;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #ffffff15;
+  z-index: 10;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: var(--cyan);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--muted);
+}
+
+nav a:hover {
+  color: white;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.hero-text {
+  max-width: 650px;
+}
+
+.tag {
+  color: var(--cyan);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 7vw, 75px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.gradient {
+  background: linear-gradient(90deg, #a99aff, #59d6e8);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  color: var(--muted);
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #8b7cff, #568ef5);
+  color: white;
+  padding: 13px 23px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+}
+
+.profile {
+  width: 280px;
+  height: 280px;
+  min-width: 220px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8b7cff, #59d6e8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 75px;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 0 70px #8b7cff55;
+}
+
+section {
+  padding: 85px 0;
+}
+
+.section-title {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.section-description {
+  color: var(--muted);
+  margin-bottom: 35px;
+  max-width: 700px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #ffffff12;
+  padding: 28px;
+  border-radius: 16px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: var(--purple);
+}
+
+.card h3 {
+  margin-bottom: 12px;
+  font-size: 21px;
+}
+
+.card p {
+  color: var(--muted);
+}
+
+.icon {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.timeline {
+  border-left: 2px solid var(--purple);
+  padding-left: 25px;
+}
+
+.timeline-item {
+  background: var(--card);
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.timeline-item h3 {
+  margin-bottom: 8px;
+}
+
+.timeline-item p {
+  color: var(--muted);
+}
+
+.vision {
+  background: linear-gradient(120deg, #222052, #103746);
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.vision p {
+  color: var(--muted);
+  margin-top: 15px;
+  max-width: 700px;
+}
+
+#game {
+  background: #0d1425;
+}
+
+.game-box {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #ffffff15;
+}
+
+.game-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  background: #070d1b;
+  border-radius: 12px;
+  border: 1px solid #ffffff20;
+  touch-action: none;
+}
+
+.game-help {
+  color: var(--muted);
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+button {
+  background: var(--purple);
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.contact {
+  background: var(--card);
+  padding: 30px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.contact p {
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: var(--muted);
+  border-top: 1px solid #ffffff15;
+}
+
+@media(max-width: 750px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .profile {
+    width: 190px;
+    height: 190px;
+    font-size: 55px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    gap: 10px;
+    font-size: 12px;
+  }
+
+  .contact {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media(max-width: 430px) {
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+}
+</style>
 </head>
 
 <body>
 
-    yo yo i'm Pavitha
-    
+<nav>
+  <div class="container nav-content">
+    <div class="logo">PAVITHA<span>.</span></div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#interests">Interests</a></li>
+      <li><a href="#game">Game</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HOME -->
+
+<header class="container hero" id="home">
+
+  <div class="hero-text">
+    <div class="tag">Student | Future Entrepreneur</div>
+
+    <h1>
+      Hello, I'm<br>
+      <span class="gradient">Pavitha Sithum.</span>
+    </h1>
+
+    <p>
+      An A-Level Commerce student at Ananda College,
+      an ACCA learner and a passionate business enthusiast.
+      I believe in learning, creating opportunities and
+      building something meaningful for the future.
+    </p>
+
+    <a href="#about" class="btn">Discover My Story ↗</a>
+  </div>
+
+  <div class="profile">PS</div>
+
+</header>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="container">
+
+    <h2 class="section-title">About Me</h2>
+
+    <p class="section-description">
+      I'm an ambitious student who loves business,
+      finance, technology and entrepreneurship.
+      I'm always interested in learning new things
+      and exploring opportunities.
+    </p>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="icon">🎓</div>
+        <h3>Education</h3>
+        <p>
+          Currently studying in the Advanced Level
+          Commerce stream at Ananda College.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>ACCA Journey</h3>
+        <p>
+          Pursuing ACCA and successfully completed
+          the Applied Knowledge level.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">💡</div>
+        <h3>Business Mindset</h3>
+        <p>
+          Passionate about business ideas,
+          entrepreneurship and creating value.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+
+<section id="journey">
+  <div class="container">
+
+    <h2 class="section-title">My Journey</h2>
+
+    <p class="section-description">
+      Every achievement starts with a first step.
+      Here is where my journey is taking me.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <h3>🎓 Ananda College</h3>
+        <p>
+          Following my Advanced Level studies
+          in the Commerce stream.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>📚 ACCA Qualification</h3>
+        <p>
+          Completed the Applied Knowledge level
+          and continuing my professional journey.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>🚀 Future Entrepreneur</h3>
+        <p>
+          Working towards my ambition of becoming
+          a successful businessman and building
+          valuable businesses.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- INTERESTS -->
+
+<section id="interests">
+  <div class="container">
+
+    <h2 class="section-title">My Interests</h2>
+
+    <p class="section-description">
+      These are some of the areas that inspire me.
+    </p>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="icon">🚀</div>
+        <h3>Entrepreneurship</h3>
+        <p>
+          Exploring business opportunities,
+          developing ideas and creating ventures.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">💰</div>
+        <h3>Finance & Accounting</h3>
+        <p>
+          Understanding financial systems,
+          accounting and business decisions.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🤖</div>
+        <h3>Technology & AI</h3>
+        <p>
+          Exploring artificial intelligence,
+          digital innovation and modern technology.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+
+<section>
+  <div class="container">
+    <div class="vision">
+
+      <div class="tag">My Vision</div>
+
+      <h2 class="section-title">
+        Think Big. Start Small. Keep Moving.
+      </h2>
+
+      <p>
+        My biggest ambition is to become a successful
+        businessman and build businesses that create
+        real value. I believe success comes through
+        knowledge, discipline, hard work and continuous
+        learning. This is only the beginning of my journey.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- SHOOTING GAME -->
+
+<section id="game">
+  <div class="container">
+
+    <h2 class="section-title">Sky Defender ✈️</h2>
+
+    <p class="section-description">
+      Take a break and enjoy my mini shooting game!
+      Destroy the enemy planes and get the highest score.
+    </p>
+
+    <div class="game-box">
+
+      <div class="game-info">
+        <div>
+          Score: <b id="score">0</b> |
+          Lives: <b id="lives">3</b> |
+          Best: <b id="best">0</b>
+        </div>
+
+        <button id="startBtn">Start Game</button>
+      </div>
+
+      <canvas id="gameCanvas" width="900" height="420"></canvas>
+
+      <p class="game-help">
+        Computer: Use LEFT and RIGHT arrows to move.
+        Press SPACE to shoot.<br>
+        Mobile: Drag your finger to move and tap to shoot.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+  <div class="container">
+
+    <div class="contact">
+
+      <div>
+        <h2>Let's Connect!</h2>
+        <p>
+          Have an idea, opportunity or project?
+          I'd love to hear from you.
+        </p>
+      </div>
+
+      <!-- Replace with your real email -->
+      <a href="mailto:YOUR_EMAIL@gmail.com" class="btn">
+        Contact Me ↗
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> Pavitha Sithum. All Rights Reserved.</p>
+  <p>Designed with passion and ambition. 🚀</p>
+</footer>
+
+<script>
+
+// Current year
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+// GAME SETUP
+
+const canvas = document.getElementById("gameCanvas");
+const ctx = canvas.getContext("2d");
+
+const scoreDisplay = document.getElementById("score");
+const livesDisplay = document.getElementById("lives");
+const bestDisplay = document.getElementById("best");
+const startBtn = document.getElementById("startBtn");
+
+const W = canvas.width;
+const H = canvas.height;
+
+let player;
+let bullets = [];
+let planes = [];
+let particles = [];
+
+let score = 0;
+let lives = 3;
+let running = false;
+let keys = {};
+let lastTime = 0;
+let spawnTimer = 0;
+let shotTimer = 0;
+let pointerShoot = false;
+let animationId = 0;
+
+let best = Number(localStorage.getItem("pavithaBest") || 0);
+bestDisplay.textContent = best;
+
+function resetGame() {
+
+  player = {
+    x: W / 2,
+    y: H - 45,
+    speed: 6
+  };
+
+  bullets = [];
+  planes = [];
+  particles = [];
+
+  score = 0;
+  lives = 3;
+
+  scoreDisplay.textContent = score;
+  livesDisplay.textContent = lives;
+
+  spawnTimer = 0;
+  shotTimer = 0;
+}
+
+function drawPlayer() {
+
+  ctx.save();
+
+  ctx.translate(player.x, player.y);
+
+  ctx.fillStyle = "#59d6e8";
+
+  ctx.beginPath();
+  ctx.moveTo(0, -25);
+  ctx.lineTo(20, 20);
+  ctx.lineTo(0, 10);
+  ctx.lineTo(-20, 20);
+  ctx.closePath();
+
+  ctx.fill();
+
+  ctx.restore();
+}
+
+function drawPlane(plane) {
+
+  ctx.save();
+
+  ctx.translate(plane.x, plane.y);
+  ctx.rotate(Math.PI);
+
+  ctx.fillStyle = plane.color;
+
+  ctx.beginPath();
+  ctx.moveTo(0, -18);
+  ctx.lineTo(9, 5);
+  ctx.lineTo(25, 14);
+  ctx.lineTo(25, 18);
+  ctx.lineTo(0, 12);
+  ctx.lineTo(-25, 18);
+  ctx.lineTo(-25, 14);
+  ctx.lineTo(-9, 5);
+  ctx.closePath();
+
+  ctx.fill();
+
+  ctx.restore();
+}
+
+function shoot() {
+
+  if (!running) return;
+
+  if (bullets.length < 7) {
+    bullets.push({
+      x: player.x,
+      y: player.y - 20,
+      speed: 9
+    });
+  }
+}
+
+function createExplosion(x, y) {
+
+  for (let i = 0; i < 10; i++) {
+
+    const angle = Math.random() * Math.PI * 2;
+    const speed = 1 + Math.random() * 3;
+
+    particles.push({
+      x: x,
+      y: y,
+      vx: Math.cos(angle) * speed,
+      vy: Math.sin(angle) * speed,
+      life: 350
+    });
+  }
+}
+
+function update(dt) {
+
+  const step = Math.min(dt / 16.67, 2);
+
+  // Player movement
+
+  if (keys.ArrowLeft || keys.a || keys.A) {
+    player.x -= player.speed * step;
+  }
+
+  if (keys.ArrowRight || keys.d || keys.D) {
+    player.x += player.speed * step;
+  }
+
+  player.x = Math.max(25, Math.min(W - 25, player.x));
+
+  // Shooting
+
+  shotTimer -= dt;
+
+  if ((keys[" "] || pointerShoot) && shotTimer <= 0) {
+    shoot();
+    shotTimer = 220;
+  }
+
+  // Bullet movement
+
+  bullets.forEach(b => b.y -= b.speed * step);
+
+  bullets = bullets.filter(b => b.y > -10);
+
+  // Spawn enemy planes
+
+  spawnTimer += dt;
+
+  if (spawnTimer > Math.max(330, 850 - score * 3)) {
+
+    planes.push({
+      x: 35 + Math.random() * (W - 70),
+      y: -25,
+      speed: 2 + Math.random() * 2 + score * 0.01,
+      color: ["#ff7a91", "#ffc76b", "#a99aff"][
+        Math.floor(Math.random() * 3)
+      ]
+    });
+
+    spawnTimer = 0;
+  }
+
+  // Move planes
+
+  planes.forEach(p => p.y += p.speed * step);
+
+  // Collision with player
+
+  for (let i = planes.length - 1; i >= 0; i--) {
+
+    const p = planes[i];
+
+    if (p.y > H + 25) {
+      planes.splice(i, 1);
+      lives--;
+      livesDisplay.textContent = lives;
+      continue;
+    }
+
+    if (
+      Math.abs(p.x - player.x) < 30 &&
+      Math.abs(p.y - player.y) < 30
+    ) {
+
+      planes.splice(i, 1);
+      lives--;
+      livesDisplay.textContent = lives;
+
+      createExplosion(p.x, p.y);
+    }
+  }
+
+  // Bullet collision with enemy planes
+
+  for (let i = planes.length - 1; i >= 0; i--) {
+
+    const p = planes[i];
+
+    const hit = bullets.findIndex(b =>
+      Math.abs(b.x - p.x) < 25 &&
+      Math.abs(b.y - p.y) < 22
+    );
+
+    if (hit !== -1) {
+
+      bullets.splice(hit, 1);
+      planes.splice(i, 1);
+
+      score += 10;
+      scoreDisplay.textContent = score;
+
+      createExplosion(p.x, p.y);
+    }
+  }
+
+  // Particles
+
+  particles.forEach(p => {
+    p.x += p.vx * step;
+    p.y += p.vy * step;
+    p.life -= dt;
+  });
+
+  particles = particles.filter(p => p.life > 0);
+
+  // Game over
+
+  if (lives <= 0) {
+
+    running = false;
+    startBtn.textContent = "Play Again";
+
+    if (score > best) {
+      best = score;
+      localStorage.setItem("pavithaBest", best);
+      bestDisplay.textContent = best;
+    }
+  }
+}
+
+function render() {
+
+  ctx.clearRect(0, 0, W, H);
+
+  // Stars
+
+  ctx.fillStyle = "#ffffff33";
+
+  for (let i = 0; i < 45; i++) {
+
+    const x = (i * 173) % W;
+    const y = (i * 97 + Date.now() / 45) % H;
+
+    ctx.fillRect(x, y, 2, 2);
+  }
+
+  if (player) drawPlayer();
+
+  // Bullets
+
+  bullets.forEach(b => {
+
+    ctx.fillStyle = "#59d6e8";
+
+    ctx.fillRect(b.x - 2, b.y - 9, 4, 12);
+  });
+
+  // Enemy planes
+
+  planes.forEach(drawPlane);
+
+  // Explosions
+
+  particles.forEach(p => {
+
+    ctx.globalAlpha = Math.max(0, p.life / 350);
+
+    ctx.fillStyle = "#ffd27c";
+
+    ctx.fillRect(p.x, p.y, 4, 4);
+
+    ctx.globalAlpha = 1;
+  });
+
+  // Game messages
+
+  if (!running) {
+
+    ctx.textAlign = "center";
+    ctx.fillStyle = "white";
+    ctx.font = "bold 27px Arial";
+
+    ctx.fillText(
+      lives <= 0 ? "GAME OVER!" : "READY FOR TAKE-OFF?",
+      W / 2,
+      H / 2
+    );
+
+    ctx.font = "15px Arial";
+    ctx.fillStyle = "#aab5ca";
+
+    ctx.fillText(
+      "Press Start Game to play",
+      W / 2,
+      H / 2 + 30
+    );
+  }
+}
+
+function gameLoop(time) {
+
+  const dt = time - lastTime;
+  lastTime = time;
+
+  if (running) {
+    update(dt);
+  }
+
+  render();
+
+  if (running) {
+    animationId = requestAnimationFrame(gameLoop);
+  }
+}
+
+// Start game
+
+startBtn.addEventListener("click", () => {
+
+  cancelAnimationFrame(animationId);
+
+  resetGame();
+
+  running = true;
+
+  startBtn.textContent = "Restart";
+
+  lastTime = performance.now();
+
+  animationId = requestAnimationFrame(gameLoop);
+});
+
+// Keyboard controls
+
+window.addEventListener("keydown", e => {
+
+  if (["ArrowLeft", "ArrowRight", " "].includes(e.key)) {
+    e.preventDefault();
+  }
+
+  keys[e.key] = true;
+});
+
+window.addEventListener("keyup", e => {
+  keys[e.key] = false;
+});
+
+// Mobile controls
+
+function movePlayer(e) {
+
+  const rect = canvas.getBoundingClientRect();
+
+  const x = (e.clientX - rect.left) / rect.width * W;
+
+  if (player) {
+    player.x = Math.max(25, Math.min(W - 25, x));
+  }
+}
+
+canvas.addEventListener("pointerdown", e => {
+
+  movePlayer(e);
+
+  pointerShoot = true;
+
+  shoot();
+});
+
+canvas.addEventListener("pointermove", e => {
+
+  if (e.buttons || e.pointerType === "touch") {
+    movePlayer(e);
+  }
+});
+
+canvas.addEventListener("pointerup", () => {
+  pointerShoot = false;
+});
+
+canvas.addEventListener("pointercancel", () => {
+  pointerShoot = false;
+});
+
+// Initial screen
+
+resetGame();
+render();
+
+</script>
+
 </body>
-
-
-
 </html>
